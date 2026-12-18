@@ -1,613 +1,166 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=280&color=gradient&customColorList=6,11,20,24,30&text=Devansh%20Kumar%20Verma&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20•%20Software%20Engineer%20•%20Machine%20Learning%20•%20LLMs%20•%20RAG&descAlignY=60"/>
-
-<br>
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=25&pause=1000&center=true&vCenter=true&width=900&lines=AI+%26+Software+Engineering;Machine+Learning+Engineer;Generative+AI+Developer;Building+Production-Ready+AI+Systems;NLP+%7C+Computer+Vision+%7C+LLMs+%7C+RAG)](https://git.io/typing-svg)
-
-<br><br>
-
-<a href="mailto:devanshonline9087@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://linkedin.com/in/devansh-1308ar">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/devanshh019">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://www.kaggle.com/">
-<img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/>
-</a>
-
-<a href="https://leetcode.com/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
-</a>
-
-<br><br>
-
-![](https://komarev.com/ghpvc/?username=devanshh019&style=for-the-badge&color=7C3AED)
-
-![](https://img.shields.io/github/followers/devanshh019?style=for-the-badge)
-
-![](https://img.shields.io/github/stars/devanshh019?affiliations=OWNER&style=for-the-badge)
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=175&color=0:0f172a,50:1e1b4b,100:4f46e5&text=Devansh%20Kumar%20Verma&fontSize=42&fontColor=f8fafc&animation=fadeIn&fontAlignY=40&desc=AI%20%C2%B7%20Python%20Engineer%20%C2%B7%20LLMs%20%C2%B7%20RAG%20%C2%B7%20Backend%20Systems&descAlignY=64&descSize=17" alt="Devansh Kumar Verma" />
 
 </div>
 
----
-
-# About Me
-
-```python
-class DevanshKumarVerma:
-
-    def __init__(self):
-
-        self.role = "AI & Software Engineering Student"
-
-        self.education = "B.Tech CSE (AI & ML)"
-
-        self.college = "Amity University Jharkhand"
-
-        self.cgpa = "8.27"
-
-        self.interests = [
-
-            "Machine Learning",
-
-            "Generative AI",
-
-            "Large Language Models",
-
-            "Retrieval-Augmented Generation",
-
-            "Natural Language Processing",
-
-            "Computer Vision",
-
-            "Backend Development",
-
-            "Software Engineering"
-
-        ]
-
-        self.current_focus = [
-
-            "Production AI Systems",
-
-            "FastAPI",
-
-            "MLOps",
-
-            "System Design",
-
-            "Open Source"
-
-        ]
-```
-
----
-
-## AI Engineer • Software Engineer
-
-I'm passionate about building **production-ready AI systems** that combine machine learning, deep learning, and software engineering to solve real-world problems.
-
-My work focuses on developing scalable AI applications using **LLMs**, **Retrieval-Augmented Generation (RAG)**, **Natural Language Processing**, **Computer Vision**, and **backend engineering**.
-
-I enjoy designing modular architectures, writing clean code, optimizing machine learning pipelines, and transforming research concepts into deployable software.
-
----
-
-# Open To
-
-- AI Engineering Internships
-- Software Engineering Internships
-- Machine Learning Engineering
-- Generative AI Projects
-- Open Source Collaboration
-- Research Opportunities
-
----
-
-# Tech Stack
-
-## Languages
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=python,java,cpp,c,sql"/>
-
-</p>
-
----
-
-## AI / Machine Learning
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://img.shields.io/badge/LangChain-000000?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/ChromaDB-5B21B6?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Transformers-4338CA?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Prompt%20Engineering-4F46E5?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Embeddings-6366F1?style=for-the-badge"/>
-
-</p>
-
----
-
-## Backend
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=flask,fastapi,mysql"/>
-
-</p>
-
----
-
-## Libraries
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Librosa-5C2D91?style=for-the-badge"/>
-
-</p>
-
----
-
-# AI / ML Expertise
-
-| Domain | Level | Expertise |
-|:------|:------:|:---------|
-| Machine Learning | ⭐⭐⭐⭐⭐ | Classification, Regression, Feature Engineering |
-| Deep Learning | ⭐⭐⭐⭐☆ | CNN, RNN, LSTM, Transfer Learning |
-| Computer Vision | ⭐⭐⭐⭐☆ | OpenCV, MobileNetV2, VGG16 |
-| NLP | ⭐⭐⭐⭐⭐ | TF-IDF, Text Classification, Tokenization |
-| LLM Engineering | ⭐⭐⭐⭐⭐ | Prompt Engineering, LangChain |
-| RAG | ⭐⭐⭐⭐⭐ | ChromaDB, Vector Search, MMR Retrieval |
-| Transformers | ⭐⭐⭐⭐☆ | Attention Mechanism, Embeddings |
-| Backend Development | ⭐⭐⭐⭐☆ | Flask, REST APIs |
-| Software Engineering | ⭐⭐⭐⭐⭐ | Git, GitHub, Modular Design |
-| Data Processing | ⭐⭐⭐⭐⭐ | Pandas, NumPy, Data Cleaning |
-
----
-
-# Featured Projects
-
-## AI Software Architect — RAG-based Guidance Assistant
-
-> **Flagship Project**
-
-A production-style Retrieval-Augmented Generation platform built using **LangChain**, **Mistral Embeddings**, and **ChromaDB** that enables intelligent document-based software architecture assistance. It supports semantic search, document ingestion, chunking, vector indexing, Maximum Marginal Relevance (MMR) retrieval, and context-grounded LLM responses through an interactive Streamlit interface. The project demonstrates modern LLM application architecture and production-oriented AI engineering. This project is based on your RAG work described in your resume.  [oai_citation:0‡Devansh_latest.pdf](sediment://file_00000000db8c71fb81d4015d8a071f5d)
-
-<details>
-
-<summary><b>View Details</b></summary>
-
-| Category | Details |
-|-----------|---------|
-| Domain | Generative AI |
-| Architecture | Retrieval-Augmented Generation |
-| Embeddings | Mistral AI |
-| Framework | LangChain |
-| Vector Database | ChromaDB |
-| Retrieval | Maximum Marginal Relevance |
-| Frontend | Streamlit |
-| Language | Python |
-| Status | Completed |
-
-### Highlights
-
-- End-to-end RAG pipeline
-- Semantic search
-- Intelligent document chunking
-- Vector indexing
-- MMR retrieval
-- Interactive Streamlit interface
-- Modular architecture
-- Production-ready design
-
-</details>
-
----
-
-## AI Emergency Call Triage & Dispatch Optimizer
-
-A multimodal AI platform that combines text classification, speech emotion recognition, and environmental sound analysis to estimate emergency type and urgency. The project integrates TF-IDF NLP, CNN-LSTM emotion recognition, MFCC audio features, and a dense fusion model into a single intelligent dispatch pipeline, presented at Amiphoria 2026.  [oai_citation:1‡Devansh_latest.pdf](sediment://file_00000000db8c71fb81d4015d8a071f5d)
-
-<details>
-
-<summary><b>View Details</b></summary>
-
-| Category | Details |
-|-----------|---------|
-| NLP | TF-IDF |
-| Emotion Model | CNN + LSTM |
-| Audio Features | MFCC |
-| Dataset | Custom + RAVDESS + UrbanSound8K |
-| Emergency Classes | 7 |
-| Emotion Classes | 8 |
-| Deployment | Streamlit |
-| Language | Python |
-| Accuracy | ~85% NLP Model |
-| Emotion Accuracy | ~72% Validation |
-| Repository | https://github.com/devanshh019 |
-
-### Key Features
-
-- Multimodal AI Pipeline
-- Emergency Classification
-- Speech Emotion Recognition
-- Background Audio Analysis
-- Feature Fusion Network
-- Live Streamlit Deployment
-- Intelligent Urgency Prediction
-- Public Safety AI
-
-### Engineering Highlights
-
-- Built a **7-class emergency classifier** using TF-IDF and Scikit-learn.
-- Developed an **8-class CNN+LSTM speech emotion recognition model** using the RAVDESS dataset.
-- Processed environmental sounds using **MFCC features** and CNN models trained on UrbanSound8K.
-- Designed a dense neural network to fuse text, emotion, and acoustic features.
-- Created a synthetic dataset of over **1000 emergency records**.
-- Presented the project during **Amiphoria 2026 – CodeCraft Expo**.
-
-</details>
-
----
-
-## AI Cattle & Buffalo Breed Recognition
-
-> **Smart India Hackathon 2025**
-
-Built a deep learning computer vision system capable of recognizing Indian cattle and buffalo breeds using transfer learning. The project includes custom dataset preparation, preprocessing, model training, evaluation, and REST API deployment for inference. It was developed for **Smart India Hackathon 2025 (Problem ID SIH25004)**.  [oai_citation:0‡Devansh_latest.pdf](sediment://file_00000000db8c71fb81d4015d8a071f5d)
-
-<details>
-
-<summary><b>View Details</b></summary>
-
-| Category | Details |
-|-----------|---------|
-| Domain | Computer Vision |
-| Framework | TensorFlow |
-| Backbone | MobileNetV2 |
-| Additional Model | VGG16 |
-| Image Processing | OpenCV |
-| Deployment | Flask REST API |
-| Classes | 11 Breeds |
-| Dataset | Custom (Published on Kaggle) |
-| Status | Completed |
-
-### Highlights
-
-- Transfer Learning
-- MobileNetV2 Fine-Tuning
-- OpenCV Image Pipeline
-- Custom Dataset Creation
-- REST API Deployment
-- Confusion Matrix Evaluation
-- Kaggle Dataset Publishing
-
-</details>
-
----
-
-# Education
-
-| Degree | Institution | Duration |
-|---------|-------------|----------|
-| **B.Tech Computer Science Engineering (AI & ML)** | **Amity University Jharkhand** | **2024 – 2028** |
-
-### Academic Highlights
-
-- Current CGPA: **8.27**
-- AI & Machine Learning Specialization
-- Strong foundation in Software Engineering, Machine Learning, Deep Learning, NLP, and Generative AI.
-- Participant in Smart India Hackathon 2025.
-
----
-
-# Technical Toolbox
+<table width="100%">
+  <tr>
+    <td width="68%" valign="middle">
+      <sub><b>AI &amp; PYTHON ENGINEER &nbsp;·&nbsp; devanshh019</b></sub>
+      <h2>Building local LLM, RAG, and multimodal Python systems <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="22" alt="waving hand" /></h2>
+      <p>B.Tech CSE (AI &amp; ML) student at <b>Amity University Jharkhand</b> (2024–2028 · CGPA <b>8.27</b>). Focused on applied GenAI, agentic workflows, and the FastAPI/Python backend systems behind them. Open to <b>AI Engineer / Python internships</b> anywhere.</p>
+    </td>
+    <td width="32%" align="center" valign="middle">
+      <a href="mailto:devanshonline9087@gmail.com"><img src="https://img.shields.io/badge/Email-1e1b4b?style=for-the-badge&logo=gmail&logoColor=f8fafc" alt="Email" /></a><br/><br/>
+      <a href="https://linkedin.com/in/devansh-verma-ai"><img src="https://img.shields.io/badge/LinkedIn-4f46e5?style=for-the-badge&logo=linkedin&logoColor=f8fafc" alt="LinkedIn" /></a><br/><br/>
+      <a href="https://github.com/devanshh019"><img src="https://img.shields.io/badge/GitHub-0f172a?style=for-the-badge&logo=github&logoColor=f8fafc" alt="GitHub" /></a>
+    </td>
+  </tr>
+</table>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="divider" />
+
+### What teams can evaluate quickly
+
+<table width="100%">
+  <tr>
+    <td width="33%" valign="top">
+      <b>Role fit</b><br/><br/>
+      AI Engineer &amp; Python Backend Internships — remote or on-site, open to relocating anywhere.
+    </td>
+    <td width="33%" valign="top">
+      <b>Public proof</b><br/><br/>
+      <b>TechExpo 2026</b> presenter · <b>Amiphoria 2026</b> CodeCraft Expo · <b>SIH 2025</b> participant (<code>SIH25004</code>).
+    </td>
+    <td width="33%" valign="top">
+      <b>Core focus</b><br/><br/>
+      Local LLMs, RAG retrieval, multi-model routing, multimodal audio/text fusion, and FastAPI services.
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+### Featured work
+
+<table width="100%">
+  <tr>
+    <td width="58%" valign="middle">
+      <sub><b>SPOTLIGHT &nbsp;·&nbsp; BACKEND &amp; AGENTIC AI (TEAM OF 6)</b></sub>
+      <h3><a href="https://github.com/devanshh019/ONPREMISIS">ONPREMISIS — Sovereign AI Workbench</a></h3>
+      <p>Local, on-premise AI workbench running Ollama inference with zero cloud calls. Features an ONNX cosine-similarity router dispatching across <b>6 task categories</b> and <b>4 local models</b>, a ReAct agent engine with ChromaDB RAG, a SHA-256 audit chain, and automated <code>.docx</code>/<code>.xlsx</code> deliverable synthesis.</p>
+      <p><b>TechExpo 2026</b> &nbsp;·&nbsp; <a href="https://youtu.be/Jgz0qYrlgSE">Demo Video</a> &nbsp;·&nbsp; <a href="https://github.com/devanshh019/ONPREMISIS">Repository</a></p>
+      <p><sub><code>Python</code> <code>FastAPI</code> <code>LangChain</code> <code>ChromaDB</code> <code>Ollama</code> <code>ONNX</code></sub></p>
+    </td>
+    <td width="42%" align="center" valign="middle">
+      <a href="https://github.com/devanshh019/ONPREMISIS">
+        <img src="https://capsule-render.vercel.app/api?type=rect&height=120&width=420&color=0:0f172a,100:4f46e5&text=ONPREMISIS&fontSize=32&fontColor=f8fafc&desc=Sovereign%20Local%20AI%20Workbench&descSize=15&descAlignY=68&fontAlignY=42" width="100%" alt="ONPREMISIS banner" />
+      </a>
+      <br/>
+      <a href="https://youtu.be/Jgz0qYrlgSE">
+        <img src="https://img.youtube.com/vi/Jgz0qYrlgSE/maxresdefault.jpg" width="100%" alt="ONPREMISIS Demo Video" />
+      </a>
+      <br/><sub><i>Click to watch demo video</i></sub>
+    </td>
+  </tr>
+</table>
+
+<table width="100%">
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/devanshh019/AI-Software-Architect">
+        <img src="https://capsule-render.vercel.app/api?type=rect&height=160&width=420&color=0:0f172a,100:1e1b4b&text=AI%20Software%20Architect&fontSize=26&fontColor=f8fafc&desc=MMR%20RAG%20%C2%B7%20Mistral%20%C2%B7%20ChromaDB&descSize=15&descAlignY=68&fontAlignY=44" width="100%" alt="AI Software Architect" />
+      </a>
+      <h4><a href="https://github.com/devanshh019/AI-Software-Architect">AI Software Architect</a></h4>
+      <p>RAG system-design assistant using ChromaDB, <code>mistral-embed</code>, and MMR retrieval with a zero-shot intent classifier, streaming responses, source citations, and markdown export.</p>
+      <p><a href="https://github.com/devanshh019/AI-Software-Architect">Source →</a> &nbsp;·&nbsp; <a href="https://raw.githubusercontent.com/devanshh019/AI-Software-Architect/main/demo/home.jpeg">Screenshot</a></p>
+      <p><sub><code>Python</code> <code>LangChain</code> <code>Mistral AI</code> <code>ChromaDB</code> <code>Streamlit</code></sub></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/devanshh019/-ai-emergency-dispatch-optimizer">
+        <img src="https://capsule-render.vercel.app/api?type=rect&height=160&width=420&color=0:0f172a,100:4f46e5&text=Emergency%20Triage&fontSize=30&fontColor=f8fafc&desc=Text%20%C2%B7%20Emotion%20%C2%B7%20Audio%20Fusion&descSize=16&descAlignY=68&fontAlignY=44" width="100%" alt="AI Emergency Call Triage" />
+      </a>
+      <h4><a href="https://github.com/devanshh019/-ai-emergency-dispatch-optimizer">AI Emergency Call Triage</a></h4>
+      <p>Multimodal fusion prototype combining call text (TF-IDF, 7 classes), vocal emotion (CNN+LSTM on RAVDESS), and background audio (MFCC CNN on UrbanSound8K) across <b>1,000+ records</b>.</p>
+      <p><b>Amiphoria 2026</b> &nbsp;·&nbsp; <a href="https://github.com/devanshh019/-ai-emergency-dispatch-optimizer">Source →</a></p>
+      <p><sub><code>TensorFlow</code> <code>Keras</code> <code>Librosa</code> <code>Scikit-learn</code> <code>Streamlit</code></sub></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/devanshh019/breed">
+        <img src="https://capsule-render.vercel.app/api?type=rect&height=160&width=420&color=0:0f172a,100:312e81&text=Breed%20Recognition&fontSize=30&fontColor=f8fafc&desc=SIH25004%20%C2%B7%20MobileNetV2%20%C2%B7%20OpenCV&descSize=16&descAlignY=68&fontAlignY=44" width="100%" alt="Cattle and Buffalo Breed Recognition" />
+      </a>
+      <h4><a href="https://github.com/devanshh019/breed">Cattle &amp; Buffalo Breed Recognition</a></h4>
+      <p>Computer vision pipeline classifying Indian bovine breeds using MobileNetV2 / VGG16 transfer learning and OpenCV for Smart India Hackathon 2025 (Team CodeCatalysts).</p>
+      <p><b>SIH25004</b> &nbsp;·&nbsp; <a href="https://github.com/devanshh019/breed">Source →</a></p>
+      <p><sub><code>Python</code> <code>TensorFlow</code> <code>Keras</code> <code>OpenCV</code> <code>NumPy</code></sub></p>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+### Technical toolkit
 
 <div align="center">
 
-### Languages
+<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn,opencv&theme=dark" alt="Python, TensorFlow, PyTorch, Scikit-learn, OpenCV" />
+<br/>
+<sub>Python · TensorFlow · PyTorch · Scikit-learn · OpenCV</sub>
 
-![](https://skillicons.dev/icons?i=python,java,cpp,c,sql)
+<br/><br/>
 
-### Frameworks
+<img src="https://skillicons.dev/icons?i=java,fastapi,flask,postgres,gcp,azure,aws,docker,git,github&theme=dark" alt="Java, FastAPI, Flask, PostgreSQL, GCP, Azure, AWS, Docker, Git, GitHub" />
+<br/>
+<sub>Java · FastAPI · Flask · PostgreSQL · GCP · Azure · AWS · Docker · Git · GitHub</sub>
 
-![](https://skillicons.dev/icons?i=tensorflow,flask,opencv)
+<br/><br/>
 
-### Tools
+<img src="https://img.shields.io/badge/LangChain-0f172a?style=flat-square&logo=langchain&logoColor=818cf8" alt="LangChain" />
+<img src="https://img.shields.io/badge/RAG-1e1b4b?style=flat-square" alt="RAG" />
+<img src="https://img.shields.io/badge/ReAct_Agents-1e1b4b?style=flat-square" alt="ReAct Agents" />
+<img src="https://img.shields.io/badge/ChromaDB-312e81?style=flat-square" alt="ChromaDB" />
+<img src="https://img.shields.io/badge/Ollama-0f172a?style=flat-square&logo=ollama&logoColor=f8fafc" alt="Ollama" />
+<img src="https://img.shields.io/badge/ONNX-1e1b4b?style=flat-square&logo=onnx&logoColor=60a5fa" alt="ONNX" />
+<img src="https://img.shields.io/badge/Mistral_AI-0f172a?style=flat-square" alt="Mistral AI" />
 
-![](https://skillicons.dev/icons?i=git,github,vscode,linux)
+<br/>
 
-### Platforms
+<img src="https://img.shields.io/badge/Transformers-1e1b4b?style=flat-square" alt="Transformers" />
+<img src="https://img.shields.io/badge/Embeddings-0f172a?style=flat-square" alt="Embeddings" />
+<img src="https://img.shields.io/badge/Prompt_Engineering-1e1b4b?style=flat-square" alt="Prompt Engineering" />
+<img src="https://img.shields.io/badge/NLP-0f172a?style=flat-square" alt="NLP" />
+<img src="https://img.shields.io/badge/Keras-1e1b4b?style=flat-square&logo=keras&logoColor=ef4444" alt="Keras" />
+<img src="https://img.shields.io/badge/Librosa-0f172a?style=flat-square" alt="Librosa" />
 
-![](https://skillicons.dev/icons?i=colab)
+<br/>
 
-</div>
-
----
-
-# Certifications & Achievements
-
-| Achievement | Description |
-|------------|-------------|
-| 🏆 Smart India Hackathon 2025 | National Level Participant (Team CodeCatalysts) |
-| 🎤 CodeCraft Expo 2026 | Presented AI Emergency Call Triage System |
-| 📘 Kaggle | Intro to Machine Learning |
-| 💻 Infosys Springboard | Introduction to Python |
-
----
-
-# Coding Profiles
-
-<div align="center">
-
-<a href="https://github.com/devanshh019">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="https://leetcode.com/u/TTWRtcgB8y/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode"/>
-</a>
-
-<a href="https://www.kaggle.com/devanshkumarverma">
-<img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle"/>
-</a>
+<img src="https://img.shields.io/badge/SQL-0f172a?style=flat-square&logo=postgresql&logoColor=60a5fa" alt="SQL" />
+<img src="https://img.shields.io/badge/NumPy-1e1b4b?style=flat-square&logo=numpy&logoColor=38bdf8" alt="NumPy" />
+<img src="https://img.shields.io/badge/Pandas-0f172a?style=flat-square&logo=pandas&logoColor=818cf8" alt="Pandas" />
+<img src="https://img.shields.io/badge/Matplotlib-1e1b4b?style=flat-square" alt="Matplotlib" />
+<img src="https://img.shields.io/badge/RESTful_APIs-0f172a?style=flat-square" alt="RESTful APIs" />
+<img src="https://img.shields.io/badge/Pydantic-1e1b4b?style=flat-square&logo=pydantic&logoColor=f43f5e" alt="Pydantic" />
+<img src="https://img.shields.io/badge/Streamlit-0f172a?style=flat-square&logo=streamlit&logoColor=f87171" alt="Streamlit" />
 
 </div>
 
-
-
----
-
-# GitHub Analytics
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=devanshh019&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=devanshh019&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=devanshh019&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
-# GitHub Activity Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=devanshh019&theme=tokyo-night&hide_border=true"/>
-
-</div>
-
----
-
-# Development Philosophy
-
-> **"Great AI products are not built by models alone—they are engineered through clean software architecture, scalable systems, and thoughtful user experience."**
-
----
-
-# Currently Working On
-
-- 🤖 Large Language Models (LLMs)
-- 📚 Retrieval-Augmented Generation (RAG)
-- ⚡ FastAPI & Backend Engineering
-- 🐳 Docker & MLOps
-- 🧠 Advanced Data Structures & Algorithms
-- 🌐 Open Source Contributions
-
----
-
-# 2026 Goals
-
-- Contribute consistently to Open Source
-- Build production-grade AI applications
-- Master FastAPI & MLOps
-- Solve 500+ LeetCode problems
-- Publish more AI projects
-- Secure an AI/ML Engineering Internship
-
----
-
-# Open Source Philosophy
-
-I believe the best way to grow as an engineer is to **build in public, contribute to open source, and continuously learn from the developer community**.
-
-I enjoy creating projects that combine **Artificial Intelligence**, **Software Engineering**, and **real-world problem solving**, with a strong focus on writing clean, maintainable, and production-ready code.
-
-My goal is not just to train models, but to build complete AI products—from data preprocessing and model development to backend APIs, deployment, and user-facing applications.
-
----
-
-# Current Focus
-
-```yaml
-Learning:
-  - Large Language Models (LLMs)
-  - FastAPI
-  - Docker
-  - MLOps
-  - System Design
-  - Advanced Data Structures & Algorithms
-
-Building:
-  - Enterprise RAG Applications
-  - AI-powered Software Engineering Tools
-  - Multimodal AI Systems
-  - Backend APIs
-  - Open Source Projects
-
-Exploring:
-  - AI Agents
-  - MCP (Model Context Protocol)
-  - LangGraph
-  - Agentic AI
-  - Vector Databases
-  - AI Infrastructure
-
-OpenTo:
-  - AI Engineering Internships
-  - Software Engineering Internships
-  - Research Collaborations
-  - Open Source Contributions
-```
-
----
-
-## 🐍 Contribution Snake
-
-<picture>
-
-<source
-media="(prefers-color-scheme: dark)"
-srcset="https://raw.githubusercontent.com/devanshh019/devanshh019/output/github-contribution-grid-snake-dark.svg">
-
-<img
-alt="snake"
-src="https://raw.githubusercontent.com/devanshh019/devanshh019/output/github-contribution-grid-snake.svg">
-
-</picture>
-
----
-
-
-
-
-# Random Dev Quote
-
-<div align="center">
-
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
-</div>
-
----
-
-# Let's Connect
-
-<div align="center">
-
-<a href="mailto:devanshonline9087@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/devansh-verma-ai/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/devanshh019">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://www.kaggle.com/devanshkumarverma">
-<img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/>
-</a>
-
-<a href="https://leetcode.com/u/TTWRtcgB8y/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
-</a>
-
-</div>
-
----
-
-# Support My Work
-
-If you find my projects helpful or interesting, consider:
-
-- ⭐ Starring my repositories
-- 🍴 Forking projects to build upon them
-- 🐛 Reporting issues
-- 💡 Suggesting new features
-- 🤝 Contributing to open-source repositories
-- 💬 Connecting with me to discuss AI and Software Engineering
-
----
-
-# Fun Facts
-
-- 🤖 I enjoy building intelligent systems that solve practical problems.
-- 📚 I continuously learn about LLMs, RAG, and modern AI engineering.
-- 🧩 I enjoy solving Data Structures & Algorithms problems.
-- 🚀 I like turning research ideas into deployable software.
-- 🌱 I believe consistency beats intensity.
-
----
-
-# Profile Summary
-
-```text
-Name          : Devansh Kumar Verma
-Role          : AI & Software Engineering Student
-Education     : B.Tech CSE (AI & ML)
-University    : Amity University Jharkhand
-CGPA          : 8.27
-Primary Stack : Python • TensorFlow • LangChain • Flask
-Interests     : AI • ML • NLP • LLMs • RAG • Computer Vision
-```
-
----
-
-<div align="center">
-
-### "Engineering intelligent software that creates real-world impact."
-
-<br>
-
-⭐ **Thanks for visiting my profile! If you like my work, consider following me and exploring my repositories.**
-
-</div>
-
----
-
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=150&color=gradient&customColorList=6,11,20,24,30"/>
-
-</div>
+<br/>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="divider" />
+
+<table width="100%">
+  <tr>
+    <td width="62%" valign="middle">
+      <h3>Let's talk about the next build</h3>
+      <p>Looking for <b>AI Engineer / Python internships</b> — remote or on-site, anywhere.</p>
+    </td>
+    <td width="38%" align="right" valign="middle">
+      <a href="mailto:devanshonline9087@gmail.com"><b>devanshonline9087@gmail.com</b></a><br/>
+      <a href="https://linkedin.com/in/devansh-verma-ai">linkedin.com/in/devansh-verma-ai</a><br/>
+      <a href="https://github.com/devanshh019">github.com/devanshh019</a>
+    </td>
+  </tr>
+</table>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=95&section=footer&color=0:0f172a,50:1e1b4b,100:4f46e5" alt="footer wave" />
